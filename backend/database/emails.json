@@ -1,0 +1,58 @@
+[
+  {
+    "id": "EMAIL-1780372950792",
+    "userEmail": "user@example.com",
+    "subject": "HEATHROW INBOX: Application Underwriting Status Update",
+    "content": "Dear Applicant, we regret to inform you that your rent-to-own lease folders has been declined due to driver eligibility credentials checks. Please cross check your driving history details and uploaded address proof files for precision.",
+    "dateSent": "2026-06-02",
+    "attachmentUrl": null
+  },
+  {
+    "id": "EMAIL-1780293974924",
+    "userEmail": "admin@example.com",
+    "subject": "HEATHROW INBOX: Rent-to-Own Application Approved!",
+    "content": "Dear Applicant, your driving credentials validation and Soft Credit review are complete. Your underwriting application status is APPROVED.\n\nDeposit requirement is activated. Please pay your refundable lease deposit of £150 in the driver portal to initiate EV key logistics delivery schedules. Your temporary motor cover documents will be generated within 1 hour.",
+    "dateSent": "2026-06-01",
+    "attachmentUrl": null
+  },
+  {
+    "id": "EMAIL-1780181825179",
+    "userEmail": "user@example.com",
+    "subject": "HEATHROW SECURITY: Motor Fleet Insurance Certificate Cover",
+    "content": "Please find attached your comprehensive motor fleet insurance certificate for your active rent-to-buy lease. Review high-visibility safety directives in case of physical breakdown cover callouts.",
+    "dateSent": "2026-05-30",
+    "attachmentUrl": "https://images.unsplash.com/photo-1586075010923-2dd4570fb338?auto=format&fit=crop&q=80&w=800"
+  },
+  {
+    "id": "EMAIL-1780181751022",
+    "userEmail": "user@example.com",
+    "subject": "HEATHROW INBOX: Rent-to-Own Application Approved!",
+    "content": "Dear Applicant, your driving credentials validation and Soft Credit review are complete. Your underwriting application status is APPROVED.\n\nDeposit requirement is activated. Please pay your refundable lease deposit of £150 in the driver portal to initiate EV key logistics delivery schedules. Your temporary motor cover documents will be generated within 1 hour.",
+    "dateSent": "2026-05-30",
+    "attachmentUrl": null
+  },
+  {
+    "id": "EMAIL-1780181743354",
+    "userEmail": "user@example.com",
+    "subject": "HEATHROW INBOX: Rent-to-Own Application Approved!",
+    "content": "Dear Applicant, your driving credentials validation and Soft Credit review are complete. Your underwriting application status is APPROVED.\n\nDeposit requirement is activated. Please pay your refundable lease deposit of £150 in the driver portal to initiate EV key logistics delivery schedules. Your temporary motor cover documents will be generated within 1 hour.",
+    "dateSent": "2026-05-30",
+    "attachmentUrl": null
+  },
+  {
+    "id": "EMAIL-101",
+    "userEmail": "user@example.com",
+    "subject": "Welcome to Rent2Buy Heathrow Support Plan!",
+    "content": "Your rent-to-buy application folder is currently being processed by underwriting advisors. Once verified, you will receive deposit billing schedules and your digital motor insurance policy.",
+    "dateSent": "2026-05-26",
+    "attachmentUrl": null
+  },
+  {
+    "id": "EMAIL-6833",
+    "userEmail": "webminglesolutios@gmail.com",
+    "subject": "R2Buy Register PIN Code Assigned",
+    "content": "Your verification code is: 752329. It will expire in 5 minutes. Use it to complete your driver registration profile.",
+    "dateSent": "2026-06-02",
+    "attachmentUrl": null
+  }
+]

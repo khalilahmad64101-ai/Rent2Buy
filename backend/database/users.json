@@ -1,0 +1,26 @@
+[
+  {
+    "email": "admin@example.com",
+    "fullName": "Office Administrator",
+    "role": "admin",
+    "passwordHash": "user123_dummy"
+  },
+  {
+    "email": "user@example.com",
+    "fullName": "John Driver Doe",
+    "role": "user",
+    "passwordHash": "user123_dummy"
+  },
+  {
+    "email": "webminglesolutions@gmail.com",
+    "fullName": "dddd",
+    "role": "user",
+    "passwordHash": "user123_dummy"
+  },
+  {
+    "email": "google.driver@example.com",
+    "fullName": "Google Authenticated Driver",
+    "role": "user",
+    "passwordHash": "google_dummy"
+  }
+]

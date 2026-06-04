@@ -1,0 +1,74 @@
+[
+  {
+    "id": "TXN-2081",
+    "userEmail": "guest@rent2go.com",
+    "date": "2026-06-02",
+    "amount": 102,
+    "method": "Credit Card",
+    "status": "Successful",
+    "carName": "Nissan Leaf EV"
+  },
+  {
+    "id": "TXN-5459",
+    "userEmail": "admin@example.com",
+    "date": "2026-06-01",
+    "amount": 101,
+    "method": "Debit Card",
+    "status": "Successful",
+    "carName": "Toyota Prius Hybrid"
+  },
+  {
+    "id": "TXN-7980",
+    "userEmail": "admin@example.com",
+    "date": "2026-05-31",
+    "amount": 80,
+    "method": "Stripe Link",
+    "status": "Successful",
+    "carName": "Nissan Leaf EV"
+  },
+  {
+    "id": "TXN-2635",
+    "userEmail": "admin@example.com",
+    "date": "2026-05-31",
+    "amount": 80,
+    "method": "Debit Card",
+    "status": "Successful",
+    "carName": "Nissan Leaf EV"
+  },
+  {
+    "id": "TXN-8026",
+    "userEmail": "admin@example.com",
+    "date": "2026-05-31",
+    "amount": 98,
+    "method": "Credit Card",
+    "status": "Successful",
+    "carName": "Tesla Model 3"
+  },
+  {
+    "id": "TXN-1258",
+    "userEmail": "user@example.com",
+    "date": "2026-05-30",
+    "amount": 60,
+    "method": "Debit Card",
+    "status": "Successful",
+    "carName": "TOYOTA PRIUS"
+  },
+  {
+    "id": "TXN-3720",
+    "userEmail": "user@example.com",
+    "date": "2026-05-30",
+    "amount": 50,
+    "method": "Debit Card",
+    "status": "Successful",
+    "carName": "TOYOTA PRIUS"
+  },
+  {
+    "id": "TXN-9912",
+    "userEmail": "user@example.com",
+    "date": "2026-05-25",
+    "amount": 45,
+    "method": "Debit Card",
+    "status": "Successful",
+    "carName": "TOYOTA PRIUS"
+  }
+]

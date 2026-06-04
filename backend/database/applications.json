@@ -1,0 +1,77 @@
+[
+  {
+    "id": "APP-4802",
+    "userEmail": "user@example.com",
+    "carName": "VAUXHALL ASTRA - 1.2 TURBO DESIGN MANUAL",
+    "dateApplied": "2026-06-02",
+    "step": 1,
+    "status": "Rejected",
+    "creditCheckStatus": "PASSED (SOFT INCOME VERIFY)",
+    "applyDetails": {
+      "durationMonths": 12,
+      "drivingLicence": "https://images.unsplash.com/photo-1554774853-aae0a22c8aa4?auto=format&fit=crop&q=80&w=800",
+      "selfieWithId": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=800",
+      "addressProof": "https://images.unsplash.com/photo-1586075010923-2dd4570fb338?auto=format&fit=crop&q=80&w=800"
+    },
+    "documentChecks": {
+      "drivingLicence": false,
+      "addressProof": false,
+      "selfie": false
+    }
+  },
+  {
+    "id": "APP-9826",
+    "userEmail": "admin@example.com",
+    "carName": "TOYOTA PRIUS - 1.8 ACTIVE HYBRID CVT",
+    "dateApplied": "2026-06-01",
+    "step": 4,
+    "status": "Approved",
+    "creditCheckStatus": "PASSED (SOFT INCOME VERIFY)",
+    "applyDetails": {
+      "durationMonths": 12,
+      "drivingLicence": "https://images.unsplash.com/photo-1554774853-aae0a22c8aa4?auto=format&fit=crop&q=80&w=800",
+      "selfieWithId": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=800",
+      "addressProof": "https://images.unsplash.com/photo-1586075010923-2dd4570fb338?auto=format&fit=crop&q=80&w=800"
+    },
+    "documentChecks": {
+      "drivingLicence": false,
+      "addressProof": false,
+      "selfie": false
+    }
+  },
+  {
+    "id": "APP-6916",
+    "userEmail": "admin@example.com",
+    "carName": "NISSAN MICRA N-TEC - 1.2 PETROL N-TEC AUTOMATIC",
+    "dateApplied": "2026-06-01",
+    "step": 1,
+    "status": "In Progress",
+    "creditCheckStatus": "PASSED (SOFT INCOME VERIFY)",
+    "applyDetails": {
+      "durationMonths": 12,
+      "drivingLicence": "https://images.unsplash.com/photo-1554774853-aae0a22c8aa4?auto=format&fit=crop&q=80&w=800",
+      "selfieWithId": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=800",
+      "addressProof": "https://images.unsplash.com/photo-1586075010923-2dd4570fb338?auto=format&fit=crop&q=80&w=800"
+    }
+  },
+  {
+    "id": "APP-4018",
+    "userEmail": "user@example.com",
+    "carName": "TOYOTA PRIUS - 1.8 ACTIVE HYBRID CVT",
+    "dateApplied": "2026-05-26",
+    "step": 4,
+    "status": "Approved",
+    "creditCheckStatus": "PASSED (SOFT INCOME VERIFY)",
+    "applyDetails": {
+      "durationMonths": "18",
+      "drivingLicence": "https://images.unsplash.com/photo-1554774853-aae0a22c8aa4?auto=format&fit=crop&q=80&w=800",
+      "selfieWithId": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=800",
+      "addressProof": "https://images.unsplash.com/photo-1586075010923-2dd4570fb338?auto=format&fit=crop&q=80&w=800"
+    },
+    "documentChecks": {
+      "drivingLicence": false,
+      "addressProof": false,
+      "selfie": false
+    }
+  }
+]
